@@ -1,0 +1,74 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.58in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{lmodern}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\setlength{\emergencystretch}{2em}
+
+\definecolor{accent}{HTML}{15365B}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlist[itemize]{leftmargin=1.2em, topsep=2pt, itemsep=3pt, parsep=0pt, partopsep=0pt, beginpenalty=10000}
+\newcommand{\sectiontitle}[1]{\vspace{5pt}{\large\bfseries\color{accent}#1}\par\vspace{1pt}\hrule\vspace{3pt}}
+\newcommand{\role}[4]{\textbf{#1} \hfill #2\\\textit{#3} \hfill #4\par}
+\newcommand{\engagement}[1]{\vspace{3pt}\textbf{#1}\par\nopagebreak}
+
+\begin{document}
+\begin{center}
+  {\LARGE\bfseries Jordan Lee}\\[3pt]
+  {\color{accent}Senior DevOps Engineer $|$ Cloud Infrastructure, Release Automation \& AI}\\[4pt]
+  Austin, TX $|$ +1 555 0100 $|$ \href{mailto:jordan.lee@example.com}{jordan.lee@example.com}\\[2pt]
+  \href{https://github.com/example}{github.com/example} $|$ \href{https://www.linkedin.com/in/example}{linkedin.com/in/example}
+\end{center}
+\vspace{-6pt}
+
+\sectiontitle{Summary}
+Senior DevOps Engineer who keeps cloud platforms fast, secure and affordable for fintech customers, including Globex Bank and Initech. Cut cloud spend by \textbf{31\%} and release time from \textbf{2 days to 45 minutes}. AWS Solutions Architect Associate and CKA certified.
+
+\sectiontitle{Skills}
+\textbf{Cloud:} AWS (EC2, EKS, IAM, Lambda), cost optimisation, Terraform\\
+\textbf{Containers:} Kubernetes, Docker, Helm, Argo CD\\
+\textbf{CI/CD:} GitHub Actions, Jenkins, release automation\\
+\textbf{Security:} IAM design, secrets management, vulnerability response\\
+\textbf{AI Engineering:} LLM apps, AI coding agents, prompt engineering
+
+\sectiontitle{Experience}
+\role{Acme Networks -- Senior DevOps Engineer}{Mar 2023 -- Present}{Cloud platform for fintech customers}{Austin, TX}
+
+\engagement{Cloud Cost \& Release Speed}
+\begin{itemize}
+  \item Cut Globex Bank's monthly AWS spend by \textbf{31\%} by leading a rightsizing and reserved-capacity programme (AWS, Terraform).
+  \item Reduced release time from \textbf{2 days to 45 minutes} by building a one-click pipeline with automatic rollback (GitHub Actions, Argo CD).
+  \item Owned the shared infrastructure modules used by \textbf{12 product teams}, so every team ships on the same secure baseline (Terraform).
+\end{itemize}
+
+\engagement{AI Tools}
+\begin{itemize}
+  \item Cut on-call response time by \textbf{two-thirds} by co-building an AI assistant that suggests the first fix from past runbooks; adopted by \textbf{6 teams} (Python, LLM API, Slack).
+\end{itemize}
+
+\role{Acme Networks -- DevOps Engineer}{Jul 2019 -- Feb 2023}{Payments platform}{Austin, TX}
+\begin{itemize}
+  \item Built the payments service's first CI pipeline, replacing manual release scripts (Jenkins).
+\end{itemize}
+
+\sectiontitle{Projects}
+\begin{itemize}
+  \item Built \textbf{\href{https://github.com/example/cost-radar}{cost-radar}}, an open-source CLI that flags idle AWS resources, with \textbf{400+ GitHub stars} (Go).
+\end{itemize}
+
+\sectiontitle{Certifications}
+\textbf{AWS Certified Solutions Architect -- Associate} $|$ \textbf{Certified Kubernetes Administrator (CKA)}
+
+\sectiontitle{Education}
+\textbf{University of Texas at Austin} \hfill 2019\\
+B.S. in Computer Science
+\end{document}

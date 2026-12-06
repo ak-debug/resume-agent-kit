@@ -1,0 +1,24 @@
+.DS_Store
+
+# Scratch work
+temp/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# Generated PDFs (keep the sample PDF so visitors can see the output)
+*.pdf
+!docs/sample_resume.pdf
+
+# Secrets
+.env

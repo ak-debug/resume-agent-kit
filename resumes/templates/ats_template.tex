@@ -1,0 +1,60 @@
+% ATS-friendly single-column resume template.
+% Copy to resumes/master/ or resumes/applications/ and replace every <...> placeholder.
+% Keep: one column, no tables or icons, escape % & _ #.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.58in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{lmodern}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\setlength{\emergencystretch}{2em}
+
+\definecolor{accent}{HTML}{15365B}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+% beginpenalty=10000 keeps a heading with its first bullet across page breaks.
+\setlist[itemize]{leftmargin=1.2em, topsep=2pt, itemsep=3pt, parsep=0pt, partopsep=0pt, beginpenalty=10000}
+\newcommand{\sectiontitle}[1]{\vspace{5pt}{\large\bfseries\color{accent}#1}\par\vspace{1pt}\hrule\vspace{3pt}}
+\newcommand{\role}[4]{\textbf{#1} \hfill #2\\\textit{#3} \hfill #4\par}
+\newcommand{\engagement}[1]{\vspace{3pt}\textbf{#1}\par\nopagebreak}
+
+\begin{document}
+\begin{center}
+  {\LARGE\bfseries <Full Name>}\\[3pt]
+  {\color{accent}<Title> $|$ <Strength 1>, <Strength 2> \& <Strength 3>}\\[4pt]
+  <City, Country> $|$ <Phone> $|$ \href{mailto:<email>}{<email>}\\[2pt]
+  \href{https://github.com/<user>}{github.com/<user>} $|$ \href{https://www.linkedin.com/in/<user>}{linkedin.com/in/<user>}
+\end{center}
+\vspace{-6pt}
+
+\sectiontitle{Summary}
+<Who you are and for whom.> <Your two best numbers.> <Two or three credentials.>
+
+\sectiontitle{Skills}
+\textbf{<Group 1>:} <item>, <item>, <item>\\
+\textbf{<Group 2>:} <item>, <item>, <item>\\
+\textbf{<Group 3>:} <item>, <item>, <item>
+
+\sectiontitle{Experience}
+\role{<Employer> -- <Title>}{<Mon YYYY> -- Present}{<One-line description of the role>}{<City>}
+
+\engagement{<Theme or customer>}
+\begin{itemize}
+  \item <Verb> <result with \textbf{number}> by <what you built or did> (<tools>).
+  \item <Verb> <result with \textbf{number}> by <what you built or did> (<tools>).
+\end{itemize}
+
+\sectiontitle{Certifications}
+\textbf{<Most relevant certification>} $|$ <Certification> $|$ <Certification>
+
+\sectiontitle{Education}
+\textbf{<University>} \hfill <Year>\\
+<Degree> $|$ <Grade, if strong>
+\end{document}
