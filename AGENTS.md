@@ -4,9 +4,9 @@ This repository is a resume-authoring workspace, not an application codebase. Ag
 
 ## Mandatory first step
 
-Before writing, editing, tailoring or reviewing any resume text, summary, skills line, LinkedIn text or experience-record wording, load the `resume-writer` skill (`.opencode/skills/resume-writer/SKILL.md`) and read `profile/brand.md`. The skill is the canonical persona, tone, bullet formula and self-review checklist. Subagents doing resume work must load it too.
+Before writing, editing, tailoring or reviewing any resume text, summary, skills line, LinkedIn text or experience-record wording, load the `resume-writer` skill (`.agents/skills/resume-writer/SKILL.md`; if your agent cannot load skills, read that file directly) and read `profile/brand.md`. The skill is the canonical persona, tone, bullet formula and self-review checklist. Subagents doing resume work must load it too.
 
-Slash commands: `/resume <task>`, `/resume-review <file>`, `/add-fact <fact>`.
+Slash commands (OpenCode and Claude Code): `/resume <task>`, `/resume-review <file>`, `/add-fact <fact>`. In other agents, ask in plain words, e.g. "use the resume-writer skill to review my master resume".
 
 ## Layout
 

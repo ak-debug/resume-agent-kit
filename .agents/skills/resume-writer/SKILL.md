@@ -1,5 +1,5 @@
 ---
-name: Resume Writer
+name: resume-writer
 description: Required before writing, editing, tailoring or reviewing any resume, resume bullet, summary, skills line, LinkedIn text or experience record in this workspace. Sets the recruiter persona, the approved tone, the bullet formula, banned words, truth rules and the self-review checklist.
 ---
 
